@@ -56,6 +56,16 @@
       <p><sub>HTML · JavaScript · installable web app · service worker · localStorage</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rehaan15790/HeaderHawk"><img src="https://raw.githubusercontent.com/Rehaan15790/HeaderHawk/main/docs/banner.svg" alt="HeaderHawk banner"></a>
+      <h3><a href="https://github.com/Rehaan15790/HeaderHawk">HeaderHawk</a></h3>
+      <p>A passive web security scanner for the command line. It checks a site's TLS, security headers, page content, cookies, software versions and exposed files, explains how to fix each problem and grades the site from A to F, without sending a single attack payload.</p>
+      <p><a href="https://github.com/Rehaan15790/HeaderHawk/actions/workflows/tests.yml"><img src="https://github.com/Rehaan15790/HeaderHawk/actions/workflows/tests.yml/badge.svg" alt="tests"></a></p>
+      <p><sub>Python · OpenSSL · pytest · GitHub Actions · 281 tests · caught 19 of 19 testable problems on badssl.com</sub></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## GitHub activity
