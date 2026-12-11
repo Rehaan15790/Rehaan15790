@@ -40,7 +40,7 @@ TERMINAL = [
 CHIPS = ["SAFE AI AGENTS", "LOCAL VOICE AI", "ML BASICS", "DATA VIZ + 3D"]
 BANNER_LINES = [
     ("whoami", "rehaan · b.tech ai & data science · year one"),
-    ("ls projects/", "belphegor/ ultron/ oceanlens-3d/ productivity-app/"),
+    ("ls projects/", "ultron/ oceanlens-3d/ headerhawk/ productivity-app/"),
     ("cat focus.txt", "safe AI agents · local voice AI · ML basics · data viz"),
 ]
 

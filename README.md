@@ -21,12 +21,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Rehaan15790/Belphegor"><img src="https://raw.githubusercontent.com/Rehaan15790/Belphegor/main/docs/banner.svg" alt="Belphegor banner"></a>
-      <h3><a href="https://github.com/Rehaan15790/Belphegor">Belphegor</a></h3>
-      <p>A self-hosted console where LLM agents run penetration tests against targets you are authorized to test. Intercept rules and approvals gate every tool call, and a recording proxy can capture the traffic as evidence.</p>
-      <p><sub>Go · Next.js · PostgreSQL · Docker</sub></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/Rehaan15790/ultron"><img src="https://raw.githubusercontent.com/Rehaan15790/ultron/main/docs/banner.svg" alt="ULTRON banner"></a>
       <h3><a href="https://github.com/Rehaan15790/ultron">ultron</a></h3>
       <p>A local voice-driven AI assistant with a command-center interface. The model sits downstream of every security decision: sanitizer, deterministic router, tiered permission gate, audit log.</p>
@@ -36,8 +30,6 @@
       </p>
       <p><sub>Python · FastAPI · Ollama · faster-whisper · ElevenLabs · 111 tests, 37 of them sandbox-escape attempts</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rehaan15790/OceanLens-3D"><img src="https://raw.githubusercontent.com/Rehaan15790/OceanLens-3D/main/docs/banner.svg" alt="OceanLens 3D banner"></a>
       <h3><a href="https://github.com/Rehaan15790/OceanLens-3D">OceanLens 3D</a></h3>
@@ -48,6 +40,8 @@
       </p>
       <p><sub>JavaScript · three.js · Python · NumPy · OGC WMS / WCS / OPeNDAP data server</sub></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rehaan15790/productivity-app"><img src="https://raw.githubusercontent.com/Rehaan15790/productivity-app/main/docs/banner.svg" alt="Productivity app banner"></a>
       <h3><a href="https://github.com/Rehaan15790/productivity-app">Productivity app</a></h3>
@@ -55,8 +49,6 @@
       <p><a href="https://rehaan15790.github.io/productivity-app/"><img src="assets/badges/open-app.svg" alt="Open the app"></a></p>
       <p><sub>HTML · JavaScript · installable web app · service worker · localStorage</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rehaan15790/HeaderHawk"><img src="https://raw.githubusercontent.com/Rehaan15790/HeaderHawk/main/docs/banner.svg" alt="HeaderHawk banner"></a>
       <h3><a href="https://github.com/Rehaan15790/HeaderHawk">HeaderHawk</a></h3>
@@ -64,7 +56,6 @@
       <p><a href="https://github.com/Rehaan15790/HeaderHawk/actions/workflows/tests.yml"><img src="https://github.com/Rehaan15790/HeaderHawk/actions/workflows/tests.yml/badge.svg" alt="tests"></a></p>
       <p><sub>Python · OpenSSL · pytest · GitHub Actions · 281 tests · caught 19 of 19 testable problems on badssl.com</sub></p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
